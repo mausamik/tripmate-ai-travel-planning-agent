@@ -1,0 +1,22 @@
+planner.py
+    |
+    v
+create_plan()
+    |
+    v
+ExecutionPlan
+    |
+    v
+planner_node()
+    |
+    v
+TripMateState
+    |
+    v
+agent_node()
+    |
+    v
+llm.bind_tools()
+    |
+    v
+Tool Call Request

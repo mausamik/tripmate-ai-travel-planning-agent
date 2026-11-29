@@ -1,0 +1,10 @@
+langchain
+langgraph
+langchain-openai
+langgraph-checkpoint-sqlite
+pydantic
+pydantic-settings
+streamlit
+requests
+python-dotenv
+langsmith

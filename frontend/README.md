@@ -1,6 +1,6 @@
 # TripMate frontend
 
-A small Streamlit interface for the TripMate AI travel planner. It is a standalone frontend prototype: the trip form and sample itinerary are usable without a running backend, and the refinement box records local notes without making API calls.
+A small Streamlit interface for the TripMate AI travel planner, styled around a day-by-day itinerary with a conversational planning panel. Send a message such as `Plan 5 days in Manali for 2 people on a ₹30,000 budget` to populate the trip overview and sample schedule. This standalone prototype does not make backend or AI calls; its itinerary is example content until the planner backend is ready.
 
 ## Run locally
 
@@ -15,4 +15,4 @@ The frontend dependency is listed here instead of the root `requirements.txt`, s
 
 ## Backend integration
 
-When the backend is ready, replace the sample data and local note handling in `app.py` with calls to its itinerary and refinement endpoints.
+When the backend is ready, replace the sample itinerary and local message handling in `app.py` with calls to its planning and refinement endpoints.
